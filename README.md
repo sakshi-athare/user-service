@@ -43,6 +43,11 @@ consumed by Order Service using **RestTemplate**.
 - Returns meaningful error responses when user is not found
 
 ---
+## Related Repositories
+- Service Registry: https://github.com/sakshi-athare/service-registry
+- Product Service: https://github.com/sakshi-athare/product-service
+- Order Service: https://github.com/sakshi-athare/order-service
+
 
 ## How to Run
 1. Start Eureka Server
